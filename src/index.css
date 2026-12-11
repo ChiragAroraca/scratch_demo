@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rescript-50: oklch(97% 0.02 27);
+  --color-rescript-100: oklch(93% 0.04 27);
+  --color-rescript-200: oklch(87% 0.07 27);
+  --color-rescript-300: oklch(79% 0.12 27);
+  --color-rescript-400: oklch(71% 0.16 27);
+  --color-rescript-500: oklch(63% 0.19 27);
+  --color-rescript-600: oklch(55% 0.17 27);
+  --color-rescript-700: oklch(47% 0.15 27);
+  --color-rescript-800: oklch(39% 0.12 27);
+  --color-rescript-900: oklch(31% 0.09 27);
+  --color-rescript-950: oklch(23% 0.06 27);
+  --font-inter: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+@keyframes wave-hand {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-28deg);
+  }
+  75% {
+    transform: rotate(22deg);
+  }
+}
+
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.75) translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes sprite-bob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+.animate-wave-hand {
+  transform-box: fill-box;
+  transform-origin: bottom left;
+  animation: wave-hand 0.45s ease-in-out infinite;
+}
+
+.animate-pop-in {
+  animation: pop-in 0.18s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-sprite-bob {
+  animation: sprite-bob 0.4s ease-in-out infinite;
+}
